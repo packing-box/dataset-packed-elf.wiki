@@ -1,4 +1,4 @@
-Tinyscript for achieving this: 
+[Tinyscript](https://github.com/dhondta/python-tinyscript) for achieving this: 
 
 ```python [labels-generator.py]
 #!/usr/bin/env python
